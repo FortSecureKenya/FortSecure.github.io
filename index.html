@@ -1,1465 +1,892 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>FortSecure Kenya | Professional Security Services in Nairobi</title>
-  <meta name="description" content="Professional security services in Nairobi, Kenya. Manned guarding, CCTV surveillance, alarm response, event security, VIP protection & security consultancy. 24/7 rapid response.">
-  <meta name="keywords" content="security services Nairobi, security guards Kenya, CCTV surveillance Nairobi, event security Kenya, private security Nairobi, alarm response services, manned guarding Kenya, VIP protection">
-  <meta name="author" content="FortSecure Kenya">
-  <meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FortSecure Kenya | Professional Security Services in Nairobi</title>
+<meta name="description" content="Professional security services in Nairobi, Kenya. Manned guarding, CCTV surveillance, alarm response, event security, VIP protection and security consultancy.">
+<meta name="keywords" content="security services Nairobi, security guards Kenya, CCTV surveillance Nairobi, event security Kenya, private security Nairobi, alarm response services, manned guarding Kenya, VIP protection">
+<meta name="author" content="FortSecure Kenya">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fortsecurekenya.github.io/">
+<meta property="og:title" content="FortSecure Kenya | Professional Security Services in Nairobi">
+<meta property="og:description" content="Professional security services in Nairobi. Your Security, Our Mission.">
+<meta property="og:image" content="https://fortsecurekenya.github.io/images/team-showcase.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://fortsecurekenya.github.io/">
+<meta name="twitter:title" content="FortSecure Kenya | Professional Security Services">
+<meta name="twitter:description" content="Professional security services in Nairobi. Your Security, Our Mission.">
+<meta name="twitter:image" content="https://fortsecurekenya.github.io/images/team-showcase.jpg">
+<link rel="canonical" href="https://fortsecurekenya.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://fortsecurekenya.github.io/">
-  <meta property="og:title" content="FortSecure Kenya | Professional Security Services in Nairobi">
-  <meta property="og:description" content="Trusted security services in Nairobi. Manned guarding, CCTV surveillance, alarm response, and more. 24/7 rapid response.">
-  <meta property="og:image" content="https://fortsecurekenya.github.io/images/team-showcase.jpg">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org/",
+  "@type":"LocalBusiness",
+  "name":"FortSecure Kenya",
+  "image":"https://fortsecurekenya.github.io/FortSecure.github.io/images/team-security.jpg",
+  "description":"Professional security services provider in Nairobi offering manned guarding, CCTV surveillance, alarm response, event security, VIP protection and security consultancy.",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Thome Estate",
+    "addressLocality":"Nairobi",
+    "addressCountry":"KE"
+  },
+  "telephone":"+254724101392",
+  "email":"fortsecurekenya@gmail.com",
+  "url":"https://fortsecurekenya.github.io/FortSecure.github.io/",
+  "areaServed":{"@type":"City","name":"Nairobi"},
+  "priceRange":"Contact for quote"
+}
+</script>
 
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://fortsecurekenya.github.io/">
-  <meta property="twitter:title" content="FortSecure Kenya | Professional Security Services">
-  <meta property="twitter:description" content="Professional security services in Nairobi. Manned guarding, CCTV surveillance, alarm response & more.">
-  <meta property="twitter:image" content="https://fortsecurekenya.github.io/images/team-showcase.jpg">
+<style>
+:root{
+  --navy:#002B5B;
+  --deep-navy:#001B38;
+  --gold:#FFD700;
+  --red:#B51F32;
+  --green:#075B3B;
+  --text:#1b1b1b;
+  --muted:#666;
+  --light:#f7f9fc;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+body{background:#fff;color:var(--text);line-height:1.6}
+a{text-decoration:none}
+button{font-family:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
 
-  <link rel="canonical" href="https://fortsecurekenya.github.io/">
+/* NAVIGATION */
+header{
+  background:var(--navy);
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 2px 10px rgba(0,0,0,.15)
+}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.logo{display:flex;align-items:center;gap:14px;color:#fff}
+.logo img{width:68px;height:68px;object-fit:contain;border-radius:12px}
+.logo span{font-size:1.4rem;font-weight:700;letter-spacing:.5px}
+nav{display:flex}
+nav ul{display:flex;list-style:none;gap:25px}
+nav ul li a{color:#fff;font-weight:500;transition:.3s}
+nav ul li a:hover{color:var(--gold)}
+.menu-toggle{
+  display:none;
+  flex-direction:column;
+  background:none;
+  border:none;
+  cursor:pointer;
+  gap:6px;
+  z-index:1001
+}
+.menu-toggle span{width:25px;height:2.5px;background:#fff;border-radius:2px}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org/",
-    "@type": "LocalBusiness",
-    "name": "FortSecure Kenya",
-    "image": "https://fortsecurekenya.github.io/FortSecure.github.io/images/team-security.jpg",
-    "description": "Professional security services provider in Nairobi offering manned guarding, CCTV surveillance, alarm response, event security, VIP protection, and security consultancy.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Thome Estate",
-      "addressLocality": "Nairobi",
-      "postalCode": "",
-      "addressCountry": "KE"
-    },
-    "telephone": "+254724101392",
-    "email": "fortsecurekenya@gmail.com",
-    "url": "https://fortsecurekenya.github.io/FortSecure.github.io/",
-    "areaServed": {
-      "@type": "City",
-      "name": "Nairobi"
-    },
-    "priceRange": "Contact for quote"
+/* HERO */
+.hero{
+  position:relative;
+  background:
+    linear-gradient(rgba(0,43,91,.84),rgba(0,43,91,.88)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  min-height:88vh;
+  display:flex;
+  align-items:center;
+  color:#fff;
+  overflow:hidden;
+  isolation:isolate
+}
+.hero-content{
+  position:relative;
+  z-index:4;
+  max-width:700px;
+  padding-top:55px;
+  padding-bottom:55px
+}
+.hero h1{font-size:3.3rem;line-height:1.2;margin-bottom:20px;animation:fadeInUp .8s ease-out}
+.hero p{font-size:1.08rem;margin-bottom:30px;color:#f1f1f1}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap}
+.btn{
+  padding:14px 26px;
+  border-radius:6px;
+  font-weight:600;
+  transition:.3s;
+  display:inline-block;
+  border:none;
+  cursor:pointer;
+  text-align:center
+}
+.btn-primary{background:#fff;color:var(--navy)}
+.btn-primary:hover{background:var(--gold);transform:translateY(-2px)}
+.btn-secondary{border:2px solid #fff;color:#fff;background:transparent}
+.btn-secondary:hover{background:#fff;color:var(--navy)}
+@keyframes fadeInUp{
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* GENERAL SECTIONS */
+.section{padding:85px 0}
+.section-title{text-align:center;margin-bottom:55px}
+.section-title h2{font-size:2.4rem;color:var(--navy);margin-bottom:12px}
+.section-title p{color:var(--muted)}
+
+/* STATS */
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:25px;
+  margin-bottom:55px
+}
+.stat-card{text-align:center;padding:28px;background:var(--light);border-radius:12px}
+.stat-number{font-size:2.4rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.stat-label{color:var(--muted)}
+
+/* WHY US */
+.why-us{background:var(--light)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.why-card{
+  background:#fff;
+  padding:28px;
+  border-left:5px solid var(--navy);
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.06);
+  transition:.3s
+}
+.why-card:hover{transform:translateY(-5px)}
+.why-card h3{color:var(--navy);margin-bottom:12px}
+.why-card p{color:var(--muted)}
+
+/* CEO */
+.ceo-section{background:#fff}
+.ceo-grid{
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:50px;
+  align-items:center
+}
+.ceo-image img{width:100%;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.ceo-content h2{font-size:2.2rem;color:var(--navy);margin-bottom:20px}
+.ceo-content>p{margin-bottom:18px;color:#555;line-height:1.8}
+.ceo-signature{margin-top:25px;border-top:2px solid #eee;padding-top:20px}
+.ceo-signature strong{display:block;color:var(--navy);font-size:1.2rem}
+.ceo-signature span{color:#777;font-size:.9rem}
+
+/* SERVICES */
+.tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:30px;
+  flex-wrap:wrap;
+  border-bottom:2px solid #eee
+}
+.tab-btn{
+  background:none;
+  border:none;
+  padding:14px 18px;
+  cursor:pointer;
+  font-weight:600;
+  color:#666;
+  border-bottom:3px solid transparent
+}
+.tab-btn.active{color:var(--navy);border-bottom-color:var(--navy)}
+.tab-content{display:none;animation:fadeIn .3s ease-in}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:28px
+}
+.service-card{
+  background:#fff;
+  border-radius:14px;
+  padding:32px 24px;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+  transition:.3s;
+  text-align:center
+}
+.service-card:hover{transform:translateY(-7px);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.service-card h3{margin-bottom:13px;color:var(--navy);font-size:1.25rem}
+.service-card p{color:#555}
+.service-card ul{text-align:left;color:#555;list-style-position:inside}
+.service-card ul li{margin-bottom:8px}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--light)}
+.carousel-container{position:relative;max-width:700px;margin:auto}
+.testimonial-slide{
+  display:none;
+  padding:38px;
+  background:#fff;
+  border-radius:12px;
+  text-align:center;
+  animation:fadeIn .5s ease-in
+}
+.testimonial-slide.active{display:block}
+.testimonial-text{font-style:italic;margin-bottom:20px;color:#333;line-height:1.8}
+.testimonial-author{font-weight:700;color:var(--navy)}
+.carousel-controls{display:flex;justify-content:center;gap:15px;margin-top:20px}
+.carousel-btn{
+  background:var(--navy);
+  color:#fff;
+  border:none;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  cursor:pointer;
+  font-size:1.2rem
+}
+.carousel-btn:hover{background:var(--gold);color:var(--navy)}
+.carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:#ccc;cursor:pointer}
+.dot.active{background:var(--navy);width:28px;border-radius:5px}
+
+/* TEAM IMAGE */
+.image-section{text-align:center}
+.image-section img{
+  display:block;
+  width:100%;
+  max-width:800px;
+  height:auto;
+  margin:auto;
+  border-radius:14px;
+  box-shadow:0 8px 25px rgba(0,0,0,.1)
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--navy),#004080);
+  color:#fff;
+  text-align:center;
+  padding:75px 20px
+}
+.cta h2{font-size:2.4rem;margin-bottom:18px}
+.cta p{font-size:1.08rem;margin-bottom:28px}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+  margin-bottom:50px
+}
+.contact-box{background:var(--light);padding:28px;border-radius:12px;text-align:center}
+.contact-box h3{color:var(--navy);margin-bottom:14px}
+.contact-box p{color:#555;margin-bottom:8px}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;margin-bottom:8px;font-weight:600;color:var(--navy)}
+.form-group input,.form-group select,.form-group textarea{
+  width:100%;
+  padding:12px 15px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:1rem;
+  font-family:inherit
+}
+.form-group textarea{min-height:150px;resize:vertical}
+.required{color:red}
+.form-message{padding:15px;margin-bottom:20px;border-radius:6px;display:none}
+.form-message.success{background:#d4edda;color:#155724;display:block}
+.form-message.error{background:#f8d7da;color:#721c24;display:block}
+
+/* CAREERS */
+.progress-container{margin-bottom:30px}
+.progress-bar{width:100%;height:8px;background:#eee;border-radius:10px;overflow:hidden;margin-bottom:15px}
+.progress-fill{height:100%;width:0%;background:var(--navy);transition:.3s}
+.progress-steps{display:flex;justify-content:space-between;font-size:.85rem;color:#999}
+.progress-step{text-align:center;flex:1}
+.progress-step.active{color:var(--navy);font-weight:600}
+
+/* FLOATING CONTACT BUTTONS */
+.fab-container{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+  z-index:999
+}
+.fab{
+  width:53px;
+  height:53px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.4rem;
+  box-shadow:0 4px 15px rgba(0,0,0,.2);
+  transition:.3s
+}
+.fab-call{background:var(--navy);color:#fff}
+.fab-whatsapp{background:#25D366;color:#fff}
+.fab-email{background:var(--gold);color:var(--navy)}
+.fab:hover{transform:scale(1.1)}
+
+/* FOOTER */
+footer{background:#00152d;color:#fff;padding:48px 0;text-align:center}
+footer img{width:85px;margin-bottom:15px}
+
+/* FESTIVE ANNOUNCEMENT */
+.festive-announcement{
+  display:none;
+  background:linear-gradient(100deg,#06452f,#087348,#06452f);
+  color:#fff;
+  text-align:center;
+  padding:13px 18px;
+  border-bottom:2px solid var(--gold);
+  font-size:.9rem;
+  letter-spacing:.3px
+}
+.festive-announcement strong{color:var(--gold)}
+.festive-sparkle{color:var(--gold);padding:0 6px}
+.festive-kicker,.festive-hero-message,.festive-footer-message,.ceo-festive-message{display:none}
+
+/* EMERALD ELEGANCE FESTIVE HERO */
+body.christmas-mode .hero{
+  min-height:690px;
+  background:
+    linear-gradient(90deg,rgba(0,27,56,.97) 0%,rgba(0,43,40,.92) 44%,rgba(0,43,40,.30) 75%,rgba(0,25,22,.08) 100%),
+    linear-gradient(rgba(0,30,25,.25),rgba(0,20,18,.38)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  isolation:isolate
+}
+body.christmas-mode .hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 10% 15%,rgba(255,215,0,.75) 0 1px,transparent 3px),
+    radial-gradient(circle at 35% 75%,rgba(255,255,255,.5) 0 1px,transparent 3px);
+  background-size:170px 170px,220px 220px;
+  opacity:.35
+}
+body.christmas-mode .hero-content{max-width:610px;padding-top:65px;padding-bottom:65px}
+body.christmas-mode .hero h1{font-size:3.2rem;text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.festive-kicker{
+  width:fit-content;
+  padding:8px 16px;
+  margin-bottom:20px;
+  border:1px solid rgba(255,215,0,.8);
+  border-radius:30px;
+  color:var(--gold);
+  background:rgba(0,0,0,.25);
+  font-size:.75rem;
+  font-weight:700;
+  letter-spacing:1.5px
+}
+body.christmas-mode .festive-kicker{display:inline-block}
+.festive-hero-message{
+  color:#fff!important;
+  font-size:1.12rem!important;
+  line-height:1.8;
+  max-width:570px;
+  padding:15px 18px;
+  margin:0 0 25px!important;
+  background:rgba(0,0,0,.25);
+  border-left:3px solid var(--gold);
+  border-radius:0 10px 10px 0
+}
+body.christmas-mode .festive-hero-message{display:block}
+
+/* REAL PHOTOGRAPHIC CHRISTMAS DISPLAY */
+.festive-display{
+  display:none;
+  position:absolute;
+  z-index:2;
+  right:3%;
+  top:5%;
+  bottom:0;
+  width:45%;
+  max-width:590px;
+  overflow:hidden;
+  border-radius:16px 16px 0 0;
+  box-shadow:0 15px 45px rgba(0,0,0,.25);
+  background:#06452f
+}
+body.christmas-mode .festive-display{display:block}
+.festive-display img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:62% center;
+  display:block
+}
+.festive-display::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(0,35,29,.12),transparent 35%,rgba(0,0,0,.04));
+  pointer-events:none
+}
+
+/* Glossy balloon accents */
+.festive-balloons{
+  display:none;
+  position:absolute;
+  z-index:3;
+  right:1%;
+  top:12%;
+  width:145px;
+  height:210px;
+  pointer-events:none
+}
+body.christmas-mode .festive-balloons{display:block}
+.balloon{
+  position:absolute;
+  width:49px;
+  height:63px;
+  border-radius:50% 50% 46% 46%;
+  box-shadow:inset -8px -7px 13px rgba(0,0,0,.22),inset 8px 6px 12px rgba(255,255,255,.45),0 5px 12px rgba(0,0,0,.18)
+}
+.balloon::after{
+  content:"";
+  position:absolute;
+  width:1px;
+  height:70px;
+  background:rgba(255,255,255,.65);
+  top:62px;
+  left:50%
+}
+.balloon.gold{background:radial-gradient(circle at 30% 25%,#fff4c5,#d9a92c 48%,#805b0b)}
+.balloon.red{background:radial-gradient(circle at 30% 25%,#ffd4d4,#c52c3c 50%,#68101d)}
+.balloon.green{background:radial-gradient(circle at 30% 25%,#e2ffe9,#087348 50%,#003d29)}
+.balloon.b1{top:0;left:44px;transform:rotate(12deg)}
+.balloon.b2{top:58px;left:0;transform:rotate(-13deg) scale(.85)}
+.balloon.b3{top:74px;left:78px;transform:rotate(12deg) scale(.9)}
+
+/* CEO seasonal message */
+.ceo-festive-message{
+  margin-top:28px;
+  padding:24px 26px;
+  background:linear-gradient(135deg,#06452f,#0b6745);
+  border:1px solid rgba(255,215,0,.65);
+  border-left:5px solid var(--gold);
+  border-radius:10px;
+  box-shadow:0 8px 25px rgba(0,27,56,.12)
+}
+.ceo-festive-message .season-label{
+  display:block;
+  color:var(--gold);
+  font-size:.75rem;
+  font-weight:700;
+  letter-spacing:1.5px;
+  margin-bottom:10px
+}
+.ceo-festive-message h3{color:#fff;font-size:1.25rem;margin-bottom:12px}
+.ceo-festive-message p{color:#f3f6f3;font-size:.95rem;line-height:1.8;margin-bottom:12px}
+.ceo-festive-message p:last-child{margin-bottom:0}
+body.christmas-mode .ceo-festive-message{display:block}
+.festive-footer-message{color:var(--gold)!important;font-weight:600;margin:0 0 12px!important}
+body.christmas-mode .festive-footer-message{display:block}
+body.christmas-mode .festive-announcement{display:block}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .ceo-grid{grid-template-columns:1fr}
+  .ceo-image{max-width:400px;margin:auto}
+}
+@media(max-width:768px){
+  nav{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:70%;
+    height:100vh;
+    background:var(--navy);
+    flex-direction:column;
+    padding:80px 30px 30px;
+    transition:.3s;
+    z-index:1000
   }
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:'Poppins',sans-serif;
-      scroll-behavior:smooth;
-    }
-
-    body{
-      background:#ffffff;
-      color:#1b1b1b;
-      line-height:1.6;
-    }
-
-    a{
-      text-decoration:none;
-    }
-
-    .container{
-      width:90%;
-      max-width:1200px;
-      margin:auto;
-    }
-
-    /* NAVBAR */
-    header{
-      background:#002B5B;
-      position:sticky;
-      top:0;
-      z-index:1000;
-      box-shadow:0 2px 10px rgba(0,0,0,0.15);
-    }
-
-    .navbar{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      padding:15px 0;
-    }
-
-    .logo{
-      display:flex;
-      align-items:center;
-      gap:14px;
-      color:#fff;
-    }
-
-    .logo img{
-      width:72px;
-      height:72px;
-      object-fit:contain;
-      border-radius:12px;
-      filter:drop-shadow(0 0 8px rgba(0,123,255,0.35));
-    }
-
-    .logo span{
-      font-size:1.5rem;
-      font-weight:700;
-      letter-spacing:1px;
-      color:#ffffff;
-    }
-
-    nav{
-      display:flex;
-    }
-
-    nav ul{
-      display:flex;
-      list-style:none;
-      gap:28px;
-    }
-
-    nav ul li a{
-      color:#fff;
-      font-weight:500;
-      transition:0.3s;
-    }
-
-    nav ul li a:hover{
-      color:#C0C0C0;
-    }
-
-    .menu-toggle {
-      display: none;
-      flex-direction: column;
-      background: none;
-      border: none;
-      cursor: pointer;
-      gap: 6px;
-      z-index: 1001;
-    }
-
-    .menu-toggle span {
-      width: 25px;
-      height: 2.5px;
-      background: #fff;
-      border-radius: 2px;
-      transition: 0.3s;
-    }
-
-    /* HERO */
-    .hero{
-      background:
-      linear-gradient(rgba(0,43,91,0.82), rgba(0,43,91,0.85)),
-      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
-      background-size:cover;
-      background-position:center;
-      min-height:95vh;
-      display:flex;
-      align-items:center;
-      color:white;
-    }
-
-    .hero-content{
-      max-width:700px;
-    }
-
-    .hero h1{
-      font-size:3.5rem;
-      line-height:1.2;
-      margin-bottom:20px;
-      animation: fadeInUp 0.8s ease-out;
-    }
-
-    @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .hero p{
-      font-size:1.1rem;
-      margin-bottom:35px;
-      color:#f1f1f1;
-    }
-
-    .hero-buttons{
-      display:flex;
-      gap:18px;
-      flex-wrap:wrap;
-    }
-
-    .btn{
-      padding:14px 28px;
-      border-radius:6px;
-      font-weight:600;
-      transition:0.3s;
-      display:inline-block;
-      border:none;
-      cursor:pointer;
-    }
-
-    .btn-primary{
-      background:#ffffff;
-      color:#002B5B;
-    }
-
-    .btn-primary:hover{
-      background:#C0C0C0;
-      transform:translateY(-2px);
-    }
-
-    .btn-secondary{
-      border:2px solid #fff;
-      color:#fff;
-      background:transparent;
-    }
-
-    .btn-secondary:hover{
-      background:#fff;
-      color:#002B5B;
-    }
-
-    /* SECTION */
-    .section{
-      padding:90px 0;
-    }
-
-    .section-title{
-      text-align:center;
-      margin-bottom:60px;
-    }
-
-    .section-title h2{
-      font-size:2.5rem;
-      color:#002B5B;
-      margin-bottom:12px;
-    }
-
-    .section-title p{
-      color:#666;
-    }
-
-    /* STATS */
-    .stats-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-      gap:30px;
-      margin-bottom:60px;
-    }
-
-    .stat-card{
-      text-align:center;
-      padding:30px;
-      background:#f7f9fc;
-      border-radius:12px;
-    }
-
-    .stat-number{
-      font-size:2.5rem;
-      font-weight:700;
-      color:#002B5B;
-      margin-bottom:10px;
-    }
-
-    .stat-label{
-      color:#666;
-      font-size:0.95rem;
-    }
-
-    /* TABS */
-    .tabs{
-      display:flex;
-      gap:10px;
-      margin-bottom:30px;
-      flex-wrap:wrap;
-      border-bottom:2px solid #eee;
-    }
-
-    .tab-btn{
-      background:none;
-      border:none;
-      padding:15px 20px;
-      cursor:pointer;
-      font-weight:600;
-      color:#666;
-      border-bottom:3px solid transparent;
-      transition:0.3s;
-    }
-
-    .tab-btn:hover{
-      color:#002B5B;
-    }
-
-    .tab-btn.active{
-      color:#002B5B;
-      border-bottom-color:#002B5B;
-    }
-
-    .tab-content{
-      display:none;
-      animation:fadeIn 0.3s ease-in;
-    }
-
-    .tab-content.active{
-      display:block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    /* SERVICES */
-    .services-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:30px;
-    }
-
-    .service-card{
-      background:#fff;
-      border-radius:14px;
-      padding:35px 25px;
-      box-shadow:0 5px 20px rgba(0,0,0,0.08);
-      transition:0.3s;
-      text-align:center;
-      cursor:pointer;
-    }
-
-    .service-card:hover{
-      transform:translateY(-10px);
-      box-shadow:0 8px 30px rgba(0,0,0,0.15);
-    }
-
-    .service-card h3{
-      margin-bottom:15px;
-      color:#002B5B;
-      font-size:1.3rem;
-    }
-
-    .service-card p{
-      color:#555;
-    }
-
-    .service-card ul {
-      text-align: left;
-      color: #555;
-      list-style-position: inside;
-    }
-
-    .service-card ul li {
-      margin-bottom: 8px;
-    }
-
-    /* TESTIMONIALS CAROUSEL */
-    .carousel-container{
-      position:relative;
-      max-width:700px;
-      margin:auto;
-    }
-
-    .testimonial-slide{
-      display:none;
-      padding:40px;
-      background:#f7f9fc;
-      border-radius:12px;
-      text-align:center;
-      animation:fadeIn 0.5s ease-in;
-    }
-
-    .testimonial-slide.active{
-      display:block;
-    }
-
-    .testimonial-text{
-      font-size:1rem;
-      font-style:italic;
-      margin-bottom:20px;
-      color:#333;
-      line-height:1.8;
-    }
-
-    .testimonial-author{
-      font-weight:700;
-      color:#002B5B;
-    }
-
-    .carousel-controls{
-      display:flex;
-      justify-content:center;
-      gap:15px;
-      margin-top:20px;
-    }
-
-    .carousel-btn{
-      background:#002B5B;
-      color:#fff;
-      border:none;
-      width:40px;
-      height:40px;
-      border-radius:50%;
-      cursor:pointer;
-      font-size:1.2rem;
-      transition:0.3s;
-    }
-
-    .carousel-btn:hover{
-      background:gold;
-      color:#002B5B;
-    }
-
-    .carousel-dots{
-      display:flex;
-      justify-content:center;
-      gap:8px;
-      margin-top:15px;
-    }
-
-    .dot{
-      width:10px;
-      height:10px;
-      border-radius:50%;
-      background:#ccc;
-      cursor:pointer;
-      transition:0.3s;
-    }
-
-    .dot.active{
-      background:#002B5B;
-      width:30px;
-      border-radius:5px;
-    }
-
-    /* WHY US */
-    .why-us{
-      background:#f7f9fc;
-    }
-
-    .why-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:25px;
-    }
-
-    .why-card{
-      background:#fff;
-      padding:30px;
-      border-left:5px solid #002B5B;
-      border-radius:10px;
-      box-shadow:0 4px 15px rgba(0,0,0,0.06);
-      transition:0.3s;
-    }
-
-    .why-card:hover{
-      transform:translateY(-5px);
-    }
-
-    .why-card h3{
-      color:#002B5B;
-      margin-bottom:12px;
-    }
-
-    .why-card p{
-      color:#666;
-    }
-
-    /* CEO SECTION */
-    .ceo-section{
-      background:#fff;
-    }
-
-    .ceo-grid{
-      display:grid;
-      grid-template-columns:1fr 1.5fr;
-      gap:50px;
-      align-items:center;
-    }
-
-    .ceo-image img{
-      width:100%;
-      border-radius:15px;
-      box-shadow:0 10px 30px rgba(0,0,0,0.1);
-    }
-
-    .ceo-content h2{
-      font-size:2.2rem;
-      color:#002B5B;
-      margin-bottom:20px;
-    }
-
-    .ceo-content p{
-      margin-bottom:18px;
-      color:#555;
-      line-height:1.8;
-    }
-
-    .ceo-signature{
-      margin-top:25px;
-      border-top:2px solid #eee;
-      padding-top:20px;
-    }
-
-    .ceo-signature strong{
-      display:block;
-      color:#002B5B;
-      font-size:1.2rem;
-    }
-
-    .ceo-signature span{
-      color:#777;
-      font-size:0.9rem;
-    }
-
-    /* TESTIMONIALS */
-    .testimonials{
-      background:#f7f9fc;
-    }
-
-    /* CTA */
-    .cta{
-      background:linear-gradient(135deg,#002B5B,#004080);
-      color:#fff;
-      text-align:center;
-      padding:80px 20px;
-    }
-
-    .cta h2{
-      font-size:2.5rem;
-      margin-bottom:20px;
-    }
-
-    .cta p{
-      font-size:1.1rem;
-      margin-bottom:30px;
-    }
-
-    /* CONTACT */
-    .contact-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:30px;
-      margin-bottom:50px;
-    }
-
-    .contact-box{
-      background:#f7f9fc;
-      padding:30px;
-      border-radius:12px;
-      text-align:center;
-    }
-
-    .contact-box h3{
-      color:#002B5B;
-      margin-bottom:15px;
-    }
-
-    .contact-box p{
-      color:#555;
-      margin-bottom:8px;
-    }
-
-    .form-group{
-      margin-bottom:20px;
-    }
-
-    .form-group label{
-      display:block;
-      margin-bottom:8px;
-      font-weight:600;
-      color:#002B5B;
-    }
-
-    .form-group input,
-    .form-group select,
-    .form-group textarea{
-      width:100%;
-      padding:12px 15px;
-      border:1px solid #ddd;
-      border-radius:6px;
-      font-size:1rem;
-      font-family:inherit;
-    }
-
-    .form-group textarea{
-      min-height:150px;
-      resize:vertical;
-    }
-
-    .required{
-      color:red;
-    }
-
-    .form-message{
-      padding:15px;
-      margin-bottom:20px;
-      border-radius:6px;
-      display:none;
-    }
-
-    .form-message.success{
-      background:#d4edda;
-      color:#155724;
-      display:block;
-    }
-
-    .form-message.error{
-      background:#f8d7da;
-      color:#721c24;
-      display:block;
-    }
-
-    /* CAREERS */
-    .progress-container{
-      margin-bottom:30px;
-    }
-
-    .progress-bar{
-      width:100%;
-      height:8px;
-      background:#eee;
-      border-radius:10px;
-      overflow:hidden;
-      margin-bottom:15px;
-    }
-
-    .progress-fill{
-      height:100%;
-      width:0%;
-      background:#002B5B;
-      transition:0.3s;
-    }
-
-    .progress-steps{
-      display:flex;
-      justify-content:space-between;
-      font-size:0.85rem;
-      color:#999;
-    }
-
-    .progress-step{
-      text-align:center;
-      flex:1;
-    }
-
-    .progress-step.active{
-      color:#002B5B;
-      font-weight:600;
-    }
-
-    /* FLOATING BUTTONS */
-    .fab-container{
-      position:fixed;
-      bottom:30px;
-      right:30px;
-      display:flex;
-      flex-direction:column;
-      gap:15px;
-      z-index:999;
-    }
-
-    .fab{
-      width:55px;
-      height:55px;
-      border-radius:50%;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      font-size:1.5rem;
-      box-shadow:0 4px 15px rgba(0,0,0,0.2);
-      transition:0.3s;
-    }
-
-    .fab-call{
-      background:#002B5B;
-      color:#fff;
-    }
-
-    .fab-whatsapp{
-      background:#25D366;
-      color:#fff;
-    }
-
-    .fab-email{
-      background:#FFD700;
-      color:#002B5B;
-    }
-
-    .fab:hover{
-      transform:scale(1.1);
-    }
-
-    /* FOOTER */
-    footer{
-      background:#001f3f;
-      color:#fff;
-      padding:50px 0;
-      text-align:center;
-    }
-
-    footer img{
-      width:90px;
-      margin-bottom:20px;
-    }
-
-    /* RESPONSIVE */
-    @media(max-width:992px){
-      .ceo-grid{
-        grid-template-columns:1fr;
-      }
-
-      .ceo-image{
-        max-width:400px;
-        margin:auto;
-      }
-    }
-
-    @media(max-width:768px){
-      nav{
-        position:fixed;
-        top:0;
-        right:-100%;
-        width:70%;
-        height:100vh;
-        background:#002B5B;
-        flex-direction:column;
-        padding:80px 30px 30px;
-        transition:0.3s;
-        z-index:1000;
-      }
-
-      nav.active{
-        right:0;
-      }
-
-      nav ul{
-        flex-direction:column;
-        gap:25px;
-      }
-
-      .menu-toggle{
-        display:flex;
-      }
-
-      .hero h1{
-        font-size:2.3rem;
-      }
-
-      .section{
-        padding:60px 0;
-      }
-
-      .section-title h2{
-        font-size:2rem;
-      }
-
-      .cta h2{
-        font-size:2rem;
-      }
-
-      .fab-container{
-        bottom:20px;
-        right:20px;
-      }
-
-      .fab{
-        width:50px;
-        height:50px;
-        font-size:1.3rem;
-      }
-
-      .section-title h2 {
-        font-size: 1.8rem;
-      }
-
-      .tabs{
-        flex-direction:column;
-      }
-
-      .tab-btn{
-        text-align:left;
-        border-bottom:none;
-        border-left:3px solid transparent;
-      }
-
-      .tab-btn.active{
-        border-left-color:#002B5B;
-        border-bottom:none;
-      }
-
-    }
-
-
-
-    /* ==============================================
-       FORTSECURE KENYA — CHRISTMAS & NEW YEAR EDITION
-       Temporary seasonal styling. Restore the saved
-       original index.html after the festive season.
-    ============================================== */
-    .festive-announcement {
-      display: none;
-      background: linear-gradient(100deg, #001B38, #002B5B 52%, #001B38);
-      color: #fff;
-      text-align: center;
-      padding: 11px 18px;
-      border-bottom: 1px solid rgba(255,215,0,.8);
-      font-size: .88rem;
-      letter-spacing: .2px;
-    }
-    .festive-announcement strong { color: #FFD700; }
-    .festive-announcement .festive-sparkle { color: #FFD700; padding: 0 5px; }
-
-    body.christmas-mode .hero {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-    }
-    body.christmas-mode .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        radial-gradient(circle at 8% 18%, rgba(255,215,0,.9) 0 1.5px, transparent 3px),
-        radial-gradient(circle at 82% 22%, rgba(255,255,255,.9) 0 1.5px, transparent 3px),
-        radial-gradient(circle at 72% 78%, rgba(255,215,0,.8) 0 1.5px, transparent 3px),
-        radial-gradient(circle at 94% 62%, rgba(255,255,255,.8) 0 1.5px, transparent 3px);
-      background-size: 175px 175px, 215px 215px, 195px 195px, 235px 235px;
-      opacity: .48;
-    }
-    body.christmas-mode .hero::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      pointer-events: none;
-      width: 290px;
-      height: 290px;
-      right: -125px;
-      top: -135px;
-      border: 1px solid rgba(255,215,0,.28);
-      border-radius: 50%;
-      box-shadow: 0 0 0 22px rgba(255,215,0,.035), 0 0 0 46px rgba(255,215,0,.025);
-    }
-    .festive-kicker {
-      display: none;
-      color: #FFD700;
-      border: 1px solid rgba(255,215,0,.75);
-      background: rgba(0,27,56,.42);
-      border-radius: 30px;
-      padding: 8px 15px;
-      margin-bottom: 20px;
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-    }
-    .hero .festive-hero-message {
-      display: none;
-      color: #fff;
-      font-size: 1.12rem;
-      line-height: 1.8;
-      max-width: 650px;
-      margin: 0 0 30px;
-    }
-
-    .ceo-festive-message {
-      display: none;
-      margin-top: 28px;
-      padding: 24px 26px;
-      background: linear-gradient(135deg, #f7f9fc, #fffdf5);
-      border-left: 4px solid #D6A928;
-      border-radius: 10px;
-      box-shadow: 0 5px 20px rgba(0,27,56,.07);
-    }
-    .ceo-festive-message .season-label {
-      display: block;
-      color: #8A6810;
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      margin-bottom: 10px;
-    }
-    .ceo-festive-message h3 {
-      color: #002B5B;
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-    }
-    .ceo-festive-message p {
-      color: #444;
-      font-size: .95rem;
-      line-height: 1.8;
-      margin-bottom: 12px;
-    }
-    .ceo-festive-message p:last-child { margin-bottom: 0; }
-    .festive-footer-message {
-      display: none;
-      color: #FFD700 !important;
-      font-weight: 600;
-      margin: 0 0 12px !important;
-      letter-spacing: .2px;
-    }
-
-    body.christmas-mode .festive-announcement { display: block; }
-    body.christmas-mode .festive-kicker { display: inline-block; }
-    body.christmas-mode .hero .festive-hero-message { display: block; }
-    body.christmas-mode .ceo-festive-message { display: block; }
-    body.christmas-mode .festive-footer-message { display: block; }
-
-    @media(max-width:768px) {
-      .festive-announcement { font-size: .76rem; line-height: 1.6; padding: 9px 12px; }
-      .festive-kicker { font-size: .67rem; letter-spacing: 1px; }
-      .hero .festive-hero-message { font-size: 1rem; }
-      .ceo-festive-message { padding: 20px 18px; text-align: left; }
-    }
-    @media(prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; }
-    }
-
-  </style>
+  nav.active{right:0}
+  nav ul{flex-direction:column;gap:25px}
+  .menu-toggle{display:flex}
+  .hero h1{font-size:2.3rem}
+  .section{padding:60px 0}
+  .section-title h2{font-size:1.8rem}
+  .cta h2{font-size:2rem}
+  .fab-container{bottom:20px;right:20px}
+  .fab{width:50px;height:50px;font-size:1.3rem}
+  .tabs{flex-direction:column}
+  .tab-btn{text-align:left;border-bottom:none;border-left:3px solid transparent}
+  .tab-btn.active{border-left-color:var(--navy);border-bottom:none}
+  .festive-announcement{font-size:.76rem;line-height:1.6;padding:9px 12px}
+  .festive-kicker{font-size:.67rem;letter-spacing:1px}
+  body.christmas-mode .hero{min-height:780px;align-items:flex-start}
+  body.christmas-mode .hero-content{padding-top:45px;padding-bottom:330px;max-width:100%}
+  body.christmas-mode .hero h1{font-size:2.25rem}
+  body.christmas-mode .hero p{font-size:.98rem}
+  .festive-display{
+    top:auto;
+    bottom:0;
+    right:0;
+    width:100%;
+    max-width:none;
+    height:340px;
+    border-radius:0;
+    opacity:.96
+  }
+  .festive-display img{object-position:65% 48%}
+  .festive-balloons{top:auto;bottom:180px;right:2%;transform:scale(.7);transform-origin:bottom right}
+  .ceo-festive-message{padding:20px 18px;text-align:left}
+}
+@media(max-width:420px){
+  .logo img{width:54px;height:54px}
+  .logo span{font-size:1.12rem}
+  body.christmas-mode .hero{min-height:800px}
+  body.christmas-mode .hero-content{padding-bottom:320px}
+  .festive-display{height:320px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important
+  }
+}
+</style>
 </head>
 
 <body>
+<a class="skip-link" href="#services" style="position:absolute;top:-100px;left:0;background:#002B5B;color:#fff;padding:8px;border-radius:0 0 4px 0;z-index:10000">Skip to content</a>
 
-  <a class="skip-link" href="#services" style="position:absolute;top:-100px;left:0;background:#002B5B;color:#fff;padding:8px;border-radius:0 0 4px 0;z-index:10000">Skip to content</a>
-
-  <header>
-    <div class="container navbar">
-      <div class="logo">
-        <img src="https://i.ibb.co/8g4GNHdD/Fort-Secure-logo.png" alt="FortSecure Kenya logo" width="72" height="72">
-        <span>FortSecure Kenya</span>
-      </div>
-
-      <button
-  class="menu-toggle"
-  id="menu-toggle"
-  aria-controls="primary-nav"
-  aria-expanded="false"
-  aria-label="Open menu"
-  type="button"
-  onclick="toggleMobileMenu()"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav id="primary-nav" role="navigation" aria-label="Primary navigation">
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#stats">Why Us</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="school-safety.html">🛡️ SchoolSafe™</a></li>
-          <li><a href="#careers">Careers</a></li>
-        </ul>
-      </nav>
+<header>
+  <div class="container navbar">
+    <div class="logo">
+      <img src="https://i.ibb.co/8g4GNHdD/Fort-Secure-logo.png" alt="FortSecure Kenya logo" width="68" height="68">
+      <span>FortSecure Kenya</span>
     </div>
-  </header>
+    <button class="menu-toggle" id="menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" type="button" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav" role="navigation" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#stats">Why Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="school-safety.html">🛡️ SchoolSafe™</a></li>
+        <li><a href="#careers">Careers</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-  <!-- TEMPORARY CHRISTMAS & NEW YEAR ANNOUNCEMENT -->
-  <div class="festive-announcement" role="status">
-    <span class="festive-sparkle">✦</span>
-    <strong>SEASON'S GREETINGS FROM FORTSECURE KENYA</strong>
-    <span class="festive-sparkle">✦</span>
-    Wishing you a peaceful Christmas and a safe, hopeful New Year. 🎄
+<div class="festive-announcement" role="status">
+  <span class="festive-sparkle">✦</span>
+  <strong>SEASON'S GREETINGS FROM FORTSECURE KENYA</strong>
+  <span class="festive-sparkle">✦</span>
+  Wishing you a peaceful Christmas and a safe, hopeful New Year. 🎄
+</div>
+
+<main id="main-content">
+<section class="hero">
+  <div class="container hero-content">
+    <div class="festive-kicker">A SEASON OF JOY. A COMMITMENT TO SAFETY.</div>
+    <h1>Professional Security Services in Nairobi</h1>
+    <p class="festive-hero-message">Celebrate the season. Cherish every moment. Let safety remain part of every celebration.</p>
+    <p>Reliable manned guarding, CCTV, alarm response, event security and VIP protection — 24/7 rapid response.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="lead-form.html">Request a Security Assessment</a>
+      <a class="btn btn-secondary" href="tel:+254724101392">Call Now</a>
+    </div>
   </div>
 
-  <main id="main-content">
-    <section class="hero">
-      <div class="container hero-content">
-        <div class="festive-kicker">A SEASON OF JOY. A COMMITMENT TO SAFETY.</div>
-        <h1>Professional Security Services in Nairobi</h1>
-        <p class="festive-hero-message">Celebrate the season. Cherish every moment. Let safety remain part of every celebration.</p>
-        <p>Reliable manned guarding, CCTV, alarm response, event security and VIP protection — 24/7 rapid response.</p>
-        <div class="hero-buttons">
-        <a class="btn btn-primary" href="lead-form.html">Request a Security Assessment</a>
-          <a class="btn btn-secondary" href="tel:+254724101392">Call Now</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- STATS SECTION -->
-    <section id="stats" class="section why-us">
-      <div class="container">
-        <div class="section-title">
-          <h2>Why Choose FortSecure Kenya?</h2>
-          <p>Professional protection you can trust</p>
-        </div>
-
-        <div class="stats-grid">
-          <div class="stat-card">
-            <div class="stat-number">100+</div>
-            <div class="stat-label">Satisfied Clients</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number">2+</div>
-            <div class="stat-label">Years of Experience</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number">24/7</div>
-            <div class="stat-label">Rapid Response</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number">100%</div>
-            <div class="stat-label">Professional Team</div>
-          </div>
-        </div>
-
-        <div class="why-grid">
-          <div class="why-card">
-            <h3>Trained &amp; Vetted Guards</h3>
-            <p>Our security personnel undergo rigorous training and background checks to ensure the highest standards of professionalism.</p>
-          </div>
-          <div class="why-card">
-            <h3>Modern Technology</h3>
-            <p>We leverage CCTV surveillance, alarm systems, and access control solutions to provide comprehensive security coverage.</p>
-          </div>
-          <div class="why-card">
-            <h3>Strategic Locations</h3>
-            <p>Our operations are strategically positioned to ensure quick response times across Nairobi and surrounding areas.</p>
-          </div>
-          <div class="why-card">
-            <h3>Transparent Pricing</h3>
-            <p>Clear, competitive pricing with no hidden costs. We work within your budget to deliver maximum value.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CEO SECTION -->
-    <section class="section ceo-section">
-      <div class="container ceo-grid">
-        <div class="ceo-image">
-          <img src="https://i.ibb.co/4Rxx5w7G/Fort-Secure-Kenya-CEO-Portrait-2.jpg" alt="Gordon Otieno, CEO of FortSecure Kenya">
-        </div>
-
-        <div class="ceo-content">
-          <h2>A Message from Our CEO</h2>
-
-          <p>
-            At FortSecure Kenya, we believe security is more than just
-            protecting property. It is about protecting people, creating peace of
-            mind, and giving every client confidence that what matters most is in
-            safe hands.
-          </p>
-
-          <p>
-            My commitment is to ensure that every client receives professional,
-            responsive and dependable security solutions tailored to their unique
-            needs.
-          </p>
-
-          <p>
-            From manned guarding and surveillance to our innovative
-            <strong>SchoolSafe™</strong> solution, we continue to look for better
-            ways to protect the people and places entrusted to us.
-          </p>
-
-          <p>
-            Thank you for choosing FortSecure Kenya. We look forward to earning
-            your trust and serving you better.
-          </p>
-
-          <div class="ceo-signature">
-            <strong>Gordon Otieno</strong>
-            <span>CEO, FortSecure Kenya</span>
-          </div>
-
-          <!-- CEO'S SEASONAL MESSAGE -->
-          <div class="ceo-festive-message">
-            <span class="season-label">A CHRISTMAS &amp; NEW YEAR MESSAGE</span>
-            <h3>Season's greetings from our CEO</h3>
-            <p>As we celebrate Christmas and welcome a new year, I wish our clients, partners, team members and the communities we serve moments of peace, joy and togetherness.</p>
-            <p>This season reminds us that the things that matter most are people, family and the places we call home. May we all take care of one another, celebrate responsibly and keep safety in mind wherever the festivities take us.</p>
-            <p>Thank you for giving FortSecure Kenya the opportunity to serve and for being part of our journey. We look forward to a new year built on trust, responsibility and a shared commitment to safety.</p>
-            <p><strong>Merry Christmas and a safe, blessed New Year.</strong></p>
-            <p><strong>Gordon Otieno</strong><br>CEO, FortSecure Kenya</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES SECTION -->
-    <section id="services" class="section">
-      <div class="container">
-        <div class="section-title">
-          <h2>Our Services</h2>
-          <p>Comprehensive security solutions for all your needs</p>
-        </div>
-
-        <div class="tabs">
-          <button class="tab-btn active" data-tab="manned">Manned Guarding</button>
-          <button class="tab-btn" data-tab="cctv">CCTV Surveillance</button>
-          <button class="tab-btn" data-tab="alarm">Alarm Response</button>
-          <button class="tab-btn" data-tab="event">Event Security</button>
-          <button class="tab-btn" data-tab="vip">VIP Protection</button>
-        </div>
-
-        <div class="tab-content active" id="manned">
-          <div class="services-grid">
-            <div class="service-card">
-              <h3>Manned Guarding</h3>
-              <p>Professional security officers for schools, churches, offices, residential estates and commercial properties.</p>
-            </div>
-            <div class="service-card">
-              <h3>Access Control</h3>
-              <p>Controlled entry and exit procedures to help protect people, premises and property.</p>
-            </div>
-            <div class="service-card">
-              <h3>Security Supervision</h3>
-              <p>Structured supervision and reporting to support consistent security operations.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-content" id="cctv">
-          <div class="services-grid">
-            <div class="service-card">
-              <h3>CCTV Surveillance</h3>
-              <p>Surveillance solutions to support monitoring, incident review and improved situational awareness.</p>
-            </div>
-            <div class="service-card">
-              <h3>Remote Monitoring</h3>
-              <p>Monitoring options designed to support the protection of your premises.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-content" id="alarm">
-          <div class="services-grid">
-            <div class="service-card">
-              <h3>Alarm Response</h3>
-              <p>Response coordination and security support when an alarm is triggered.</p>
-            </div>
-            <div class="service-card">
-              <h3>Incident Reporting</h3>
-              <p>Clear reporting to help clients understand incidents and follow-up actions.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-content" id="event">
-          <div class="services-grid">
-            <div class="service-card">
-              <h3>Event Security</h3>
-              <p>Security planning, access control and crowd management for events and gatherings.</p>
-            </div>
-            <div class="service-card">
-              <h3>Crowd Management</h3>
-              <p>Organised movement and access arrangements to support safe event environments.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-content" id="vip">
-          <div class="services-grid">
-            <div class="service-card">
-              <h3>VIP Protection</h3>
-              <p>Personal security support and protection planning tailored to individual requirements.</p>
-            </div>
-            <div class="service-card">
-              <h3>Security Consultancy</h3>
-              <p>Practical security assessments and recommendations based on your environment and needs.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TESTIMONIALS SECTION -->
-    <section id="testimonials" class="section testimonials">
-      <div class="container">
-        <div class="section-title">
-          <h2>What Our Clients Say</h2>
-          <p>Building trust through professional service</p>
-        </div>
-
-        <div class="carousel-container">
-          <div class="testimonial-slide active">
-            <p class="testimonial-text">"FortSecure Kenya has provided excellent security services. Their team is professional, reliable and always alert."</p>
-            <p class="testimonial-author">— Client, Nairobi</p>
-          </div>
-
-          <div class="testimonial-slide">
-            <p class="testimonial-text">"We appreciate the professionalism and commitment shown by the FortSecure team. Their guards are courteous and dependable."</p>
-            <p class="testimonial-author">— Client, Nairobi</p>
-          </div>
-
-          <div class="testimonial-slide">
-            <p class="testimonial-text">"FortSecure Kenya has helped us maintain a secure environment. Their guards are trained and courteous. Highly recommended!"</p>
-            <p class="testimonial-author">— Margaret Otieno, Residential Complex Manager</p>
-          </div>
-
-          <div class="carousel-controls">
-            <button class="carousel-btn" id="prev-btn">❮</button>
-            <button class="carousel-btn" id="next-btn">❯</button>
-          </div>
-
-          <div class="carousel-dots" id="carousel-dots"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- IMAGE SHOWCASE SECTION -->
-    <section class="section" style="background: #f7f9fc;">
-      <div class="container">
-        <div class="section-title">
-          <h2>Our Team in Action</h2>
-          <p>Professional security services at work</p>
-        </div>
-        <div class="image-section">
-          <img
-            src="https://i.ibb.co/JR9H0F9X/hero-bg.jpg"
-            alt="FortSecure Kenya security officer on site"
-            width="800"
-            height="600"
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA SECTION -->
-    <section class="cta">
-      <div class="container">
-        <h2>Ready to Secure Your Property?</h2>
-        <p>Get a free security assessment from our expert team today</p>
-        <a class="btn btn-primary" href="lead-form.html">Request a Security Assessment</a>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="section-title">
-          <h2>Get in Touch</h2>
-          <p>Quick response • Professional service • 24/7 availability</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-box">
-            <h3>📞 Call Us</h3>
-            <p><strong>+254 724 101 392</strong></p>
-            <p>Available 24/7 for emergency response</p>
-          </div>
-
-          <div class="contact-box">
-            <h3>📧 Email Us</h3>
-            <p><strong>fortsecurekenya@gmail.com</strong></p>
-            <p>Response within 2 hours during business hours</p>
-          </div>
-
-          <div class="contact-box">
-            <h3>📍 Visit Us</h3>
-            <p><strong>Thome Estate, Nairobi</strong></p>
-            <p>Kenya</p>
-          </div>
-        </div>
-
-        <div style="margin-top: 60px; max-width: 600px; margin-left: auto; margin-right: auto;">
-          <h3 style="color: #002B5B; margin-bottom: 20px; text-align: center;">Send us a Message</h3>
-          <form id="contact-form" method="POST" action="https://formspree.io/f/xkoyvdza">
-            <div id="form-message" class="form-message"></div>
-
-            <div class="form-group">
-              <label for="name">Name <span class="required">*</span></label>
-              <input type="text" id="name" name="name" required>
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email <span class="required">*</span></label>
-              <input type="email" id="email" name="email" required>
-            </div>
-
-            <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone">
-            </div>
-
-            <div class="form-group">
-              <label for="service">Service Interested In</label>
-              <select id="service" name="service">
-                <option value="">-- Select Service --</option>
-                <option value="manned-guarding">Manned Guarding</option>
-                <option value="cctv">CCTV Surveillance</option>
-                <option value="alarm-response">Alarm Response</option>
-                <option value="event-security">Event Security</option>
-                <option value="vip-protection">VIP Protection</option>
-                <option value="consultancy">Security Consultancy</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Message <span class="required">*</span></label>
-              <textarea id="message" name="message" required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- CAREERS SECTION -->
-    <section id="careers" class="section" style="background: #f7f9fc;">
-      <div class="container">
-        <div class="section-title">
-          <h2>Join Our Team</h2>
-          <p>We're always looking for professional security personnel</p>
-        </div>
-
-        <div style="max-width: 600px; margin: auto;">
-          <form id="job-form" method="POST" action="https://formspree.io/f/xkoyvdza">
-            <div id="job-form-message" class="form-message"></div>
-
-            <div class="progress-container">
-              <div class="progress-bar">
-                <div class="progress-fill" id="progress-fill"></div>
-              </div>
-              <div class="progress-steps">
-                <div class="progress-step active" id="step-1">Application</div>
-                <div class="progress-step" id="step-2">Review</div>
-                <div class="progress-step" id="step-3">Interview</div>
-                <div class="progress-step" id="step-4">Hired</div>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="job-name">Full Name <span class="required">*</span></label>
-              <input type="text" id="job-name" name="name" required>
-            </div>
-
-            <div class="form-group">
-              <label for="job-email">Email <span class="required">*</span></label>
-              <input type="email" id="job-email" name="email" required>
-            </div>
-
-            <div class="form-group">
-              <label for="job-phone">Phone Number</label>
-              <input type="tel" id="job-phone" name="phone">
-            </div>
-
-            <div class="form-group">
-              <label for="position">Position Applying For</label>
-              <select id="position" name="position">
-                <option value="">-- Select Position --</option>
-                <option value="security-guard">Security Guard</option>
-                <option value="supervisor">Security Supervisor</option>
-                <option value="cctv-operator">CCTV Operator</option>
-                <option value="patrol-officer">Patrol Officer</option>
-              </select>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
-
-            <div id="application-status" class="status-badge" style="display: none; margin-top: 20px;"></div>
-            <p id="tracking-id" style="text-align: center; margin-top: 10px; color: #002B5B; display: none;"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FLOATING ACTION BUTTONS -->
-  <div class="fab-container">
-    <a href="tel:+254724101392" class="fab fab-call" title="Call us">📞</a>
-    <a href="https://wa.me/254724101392?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20security%20services" class="fab fab-whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">💬</a>
-    <a href="mailto:fortsecurekenya@gmail.com" class="fab fab-email" title="Email us">✉️</a>
+  <div class="festive-display" aria-hidden="true">
+    <img src="https://www.dbackdrop.com/cdn/shop/files/BRP8-114-3.jpg?v=1723688891" alt="">
   </div>
+  <div class="festive-balloons" aria-hidden="true">
+    <span class="balloon gold b1"></span>
+    <span class="balloon red b2"></span>
+    <span class="balloon green b3"></span>
+  </div>
+</section>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <p class="festive-footer-message">Merry Christmas &amp; a safe New Year — Your Security, Our Mission.</p>
-      <img src="https://i.ibb.co/8g4GNHdD/Fort-Secure-logo.png" alt="FortSecure Kenya logo" width="90" height="90">
-      <h3 style="color: #fff; margin-bottom: 10px;">FortSecure Kenya</h3>
-      <p>&copy; 2026 FortSecure Kenya. All rights reserved. | Professional Security Services in Nairobi</p>
-      <p style="margin-top: 15px; font-size: 0.9rem;">24/7 Emergency Response | Trained & Certified Professionals | Trusted by 100+ Clients</p>
+<section id="stats" class="section why-us">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose FortSecure Kenya?</h2>
+      <p>Professional protection you can trust</p>
     </div>
-  </footer>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-number">100+</div><div class="stat-label">Satisfied Clients</div></div>
+      <div class="stat-card"><div class="stat-number">2+</div><div class="stat-label">Years of Experience</div></div>
+      <div class="stat-card"><div class="stat-number">24/7</div><div class="stat-label">Rapid Response</div></div>
+      <div class="stat-card"><div class="stat-number">100%</div><div class="stat-label">Professional Team</div></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><h3>Trained &amp; Vetted Guards</h3><p>Our security personnel undergo rigorous training and background checks to ensure the highest standards of professionalism.</p></div>
+      <div class="why-card"><h3>Modern Technology</h3><p>We leverage CCTV surveillance, alarm systems, and access control solutions to provide comprehensive security coverage.</p></div>
+      <div class="why-card"><h3>Strategic Locations</h3><p>Our operations are strategically positioned to ensure quick response times across Nairobi and surrounding areas.</p></div>
+      <div class="why-card"><h3>Transparent Pricing</h3><p>Clear, competitive pricing with no hidden costs. We work within your budget to deliver maximum value.</p></div>
+    </div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="section ceo-section">
+  <div class="container ceo-grid">
+    <div class="ceo-image">
+      <img src="https://i.ibb.co/4Rxx5w7G/Fort-Secure-Kenya-CEO-Portrait-2.jpg" alt="Gordon Otieno, CEO of FortSecure Kenya">
+    </div>
+    <div class="ceo-content">
+      <h2>A Message from Our CEO</h2>
+      <p>At FortSecure Kenya, we believe security is more than just protecting property. It is about protecting people, creating peace of mind, and giving every client confidence that what matters most is in safe hands.</p>
+      <p>My commitment is to ensure that every client receives professional, responsive and dependable security solutions tailored to their unique needs.</p>
+      <p>From manned guarding and surveillance to our innovative <strong>SchoolSafe™</strong> solution, we continue to look for better ways to protect the people and places entrusted to us.</p>
+      <p>Thank you for choosing FortSecure Kenya. We look forward to earning your trust and serving you better.</p>
+      <div class="ceo-signature">
+        <strong>Gordon Otieno</strong>
+        <span>CEO, FortSecure Kenya</span>
+      </div>
+      <div class="ceo-festive-message">
+        <span class="season-label">A CHRISTMAS &amp; NEW YEAR MESSAGE</span>
+        <h3>Season's greetings from our CEO</h3>
+        <p>As we celebrate Christmas and welcome a new year, I wish our clients, partners, team members and the communities we serve moments of peace, joy and togetherness.</p>
+        <p>This season reminds us that the things that matter most are people, family and the places we call home. May we all take care of one another, celebrate responsibly and keep safety in mind wherever the festivities take us.</p>
+        <p>Thank you for giving FortSecure Kenya the opportunity to serve and for being part of our journey. We look forward to a new year built on trust, responsibility and a shared commitment to safety.</p>
+        <p><strong>Merry Christmas and a safe, blessed New Year.</strong></p>
+        <p><strong>Gordon Otieno</strong><br>CEO, FortSecure Kenya</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script>
-    function toggleMobileMenu() {
-      const nav = document.getElementById("primary-nav");
-      const button = document.getElementById("menu-toggle");
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-title"><h2>Our Services</h2><p>Comprehensive security solutions for all your needs</p></div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="manned">Manned Guarding</button>
+      <button class="tab-btn" data-tab="cctv">CCTV Surveillance</button>
+      <button class="tab-btn" data-tab="alarm">Alarm Response</button>
+      <button class="tab-btn" data-tab="event">Event Security</button>
+      <button class="tab-btn" data-tab="vip">VIP Protection</button>
+    </div>
+    <div class="tab-content active" id="manned">
+      <div class="services-grid">
+        <div class="service-card"><h3>Manned Guarding</h3><p>Professional security officers for schools, churches, offices, residential estates and commercial properties.</p></div>
+        <div class="service-card"><h3>Access Control</h3><p>Controlled entry and exit procedures to help protect people, premises and property.</p></div>
+        <div class="service-card"><h3>Security Supervision</h3><p>Structured supervision and reporting to support consistent security operations.</p></div>
+      </div>
+    </div>
+    <div class="tab-content" id="cctv">
+      <div class="services-grid">
+        <div class="service-card"><h3>CCTV Surveillance</h3><p>Surveillance solutions to support monitoring, incident review and improved situational awareness.</p></div>
+        <div class="service-card"><h3>Remote Monitoring</h3><p>Monitoring options designed to support the protection of your premises.</p></div>
+      </div>
+    </div>
+    <div class="tab-content" id="alarm">
+      <div class="services-grid">
+        <div class="service-card"><h3>Alarm Response</h3><p>Response coordination and security support when an alarm is triggered.</p></div>
+        <div class="service-card"><h3>Incident Reporting</h3><p>Clear reporting to help clients understand incidents and follow-up actions.</p></div>
+      </div>
+    </div>
+    <div class="tab-content" id="event">
+      <div class="services-grid">
+        <div class="service-card"><h3>Event Security</h3><p>Security planning, access control and crowd management for events and gatherings.</p></div>
+        <div class="service-card"><h3>Crowd Management</h3><p>Organised movement and access arrangements to support safe event environments.</p></div>
+      </div>
+    </div>
+    <div class="tab-content" id="vip">
+      <div class="services-grid">
+        <div class="service-card"><h3>VIP Protection</h3><p>Personal security support and protection planning tailored to individual requirements.</p></div>
+        <div class="service-card"><h3>Security Consultancy</h3><p>Practical security assessments and recommendations based on your environment and needs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      if (!nav || !button) return;
+<section id="testimonials" class="section testimonials">
+  <div class="container">
+    <div class="section-title"><h2>What Our Clients Say</h2><p>Building trust through professional service</p></div>
+    <div class="carousel-container">
+      <div class="testimonial-slide active"><p class="testimonial-text">"FortSecure Kenya has provided excellent security services. Their team is professional, reliable and always alert."</p><p class="testimonial-author">— Client, Nairobi</p></div>
+      <div class="testimonial-slide"><p class="testimonial-text">"We appreciate the professionalism and commitment shown by the FortSecure team. Their guards are courteous and dependable."</p><p class="testimonial-author">— Client, Nairobi</p></div>
+      <div class="testimonial-slide"><p class="testimonial-text">"FortSecure Kenya has helped us maintain a secure environment. Their guards are trained and courteous. Highly recommended!"</p><p class="testimonial-author">— Margaret Otieno, Residential Complex Manager</p></div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prev-btn">❮</button>
+        <button class="carousel-btn" id="next-btn">❯</button>
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+  </div>
+</section>
 
-      const isOpen = nav.classList.toggle("active");
+<section class="section" style="background:#f7f9fc">
+  <div class="container">
+    <div class="section-title"><h2>Our Team in Action</h2><p>Professional security services at work</p></div>
+    <div class="image-section">
+      <img src="https://i.ibb.co/JR9H0F9X/hero-bg.jpg" alt="FortSecure Kenya security officer on site" width="800" height="600">
+    </div>
+  </div>
+</section>
 
-      button.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      button.setAttribute(
-        "aria-label",
-        isOpen ? "Close menu" : "Open menu"
-      );
-    }
+<section class="cta">
+  <div class="container">
+    <h2>Ready to Secure Your Property?</h2>
+    <p>Get a free security assessment from our expert team today</p>
+    <a class="btn btn-primary" href="lead-form.html">Request a Security Assessment</a>
+  </div>
+</section>
 
-    /* Close the mobile menu after selecting a navigation link */
-    document.addEventListener("DOMContentLoaded", function () {
-      const nav = document.getElementById("primary-nav");
-      const button = document.getElementById("menu-toggle");
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-title"><h2>Get in Touch</h2><p>Quick response • Professional service • 24/7 availability</p></div>
+    <div class="contact-grid">
+      <div class="contact-box"><h3>📞 Call Us</h3><p><strong>+254 724 101 392</strong></p><p>Available 24/7 for emergency response</p></div>
+      <div class="contact-box"><h3>📧 Email Us</h3><p><strong>fortsecurekenya@gmail.com</strong></p><p>Response within 2 hours during business hours</p></div>
+      <div class="contact-box"><h3>📍 Visit Us</h3><p><strong>Thome Estate, Nairobi</strong></p><p>Kenya</p></div>
+    </div>
+    <div style="margin-top:60px;max-width:600px;margin-left:auto;margin-right:auto">
+      <h3 style="color:#002B5B;margin-bottom:20px;text-align:center">Send us a Message</h3>
+      <form id="contact-form" method="POST" action="https://formspree.io/f/xkoyvdza">
+        <div id="form-message" class="form-message"></div>
+        <div class="form-group"><label for="name">Name <span class="required">*</span></label><input type="text" id="name" name="name" required></div>
+        <div class="form-group"><label for="email">Email <span class="required">*</span></label><input type="email" id="email" name="email" required></div>
+        <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone"></div>
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service">
+            <option value="">-- Select Service --</option>
+            <option value="manned-guarding">Manned Guarding</option>
+            <option value="cctv">CCTV Surveillance</option>
+            <option value="alarm-response">Alarm Response</option>
+            <option value="event-security">Event Security</option>
+            <option value="vip-protection">VIP Protection</option>
+            <option value="consultancy">Security Consultancy</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="message">Message <span class="required">*</span></label><textarea id="message" name="message" required></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
 
-      if (!nav || !button) return;
+<section id="careers" class="section" style="background:#f7f9fc">
+  <div class="container">
+    <div class="section-title"><h2>Join Our Team</h2><p>We're always looking for professional security personnel</p></div>
+    <div style="max-width:600px;margin:auto">
+      <form id="job-form" method="POST" action="https://formspree.io/f/xkoyvdza">
+        <div id="job-form-message" class="form-message"></div>
+        <div class="progress-container">
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="progress-steps">
+            <div class="progress-step active" id="step-1">Application</div>
+            <div class="progress-step" id="step-2">Review</div>
+            <div class="progress-step" id="step-3">Interview</div>
+            <div class="progress-step" id="step-4">Hired</div>
+          </div>
+        </div>
+        <div class="form-group"><label for="job-name">Full Name <span class="required">*</span></label><input type="text" id="job-name" name="name" required></div>
+        <div class="form-group"><label for="job-email">Email <span class="required">*</span></label><input type="email" id="job-email" name="email" required></div>
+        <div class="form-group"><label for="job-phone">Phone Number</label><input type="tel" id="job-phone" name="phone"></div>
+        <div class="form-group">
+          <label for="position">Position Applying For</label>
+          <select id="position" name="position">
+            <option value="">-- Select Position --</option>
+            <option value="security-guard">Security Guard</option>
+            <option value="supervisor">Security Supervisor</option>
+            <option value="cctv-operator">CCTV Operator</option>
+            <option value="patrol-officer">Patrol Officer</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Submit Application</button>
+        <div id="application-status" class="status-badge" style="display:none;margin-top:20px"></div>
+        <p id="tracking-id" style="text-align:center;margin-top:10px;color:#002B5B;display:none"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
 
-      nav.querySelectorAll("a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          nav.classList.remove("active");
-          button.setAttribute("aria-expanded", "false");
-          button.setAttribute("aria-label", "Open menu");
-        });
-      });
+<div class="fab-container">
+  <a href="tel:+254724101392" class="fab fab-call" title="Call us">📞</a>
+  <a href="https://wa.me/254724101392?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20security%20services" class="fab fab-whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">💬</a>
+  <a href="mailto:fortsecurekenya@gmail.com" class="fab fab-email" title="Email us">✉️</a>
+</div>
+
+<footer>
+  <div class="container">
+    <p class="festive-footer-message">Merry Christmas &amp; a safe New Year — Your Security, Our Mission.</p>
+    <img src="https://i.ibb.co/8g4GNHdD/Fort-Secure-logo.png" alt="FortSecure Kenya logo" width="90" height="90">
+    <h3 style="color:#fff;margin-bottom:10px">FortSecure Kenya</h3>
+    <p>&copy; 2026 FortSecure Kenya. All rights reserved. | Professional Security Services in Nairobi</p>
+    <p style="margin-top:15px;font-size:.9rem">24/7 Emergency Response | Trained &amp; Certified Professionals | Trusted by 100+ Clients</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+function toggleMobileMenu(){
+  const nav=document.getElementById("primary-nav");
+  const button=document.getElementById("menu-toggle");
+  if(!nav||!button)return;
+  const isOpen=nav.classList.toggle("active");
+  button.setAttribute("aria-expanded",isOpen?"true":"false");
+  button.setAttribute("aria-label",isOpen?"Close menu":"Open menu");
+}
+document.addEventListener("DOMContentLoaded",function(){
+  const nav=document.getElementById("primary-nav");
+  const button=document.getElementById("menu-toggle");
+  if(!nav||!button)return;
+  nav.querySelectorAll("a").forEach(function(link){
+    link.addEventListener("click",function(){
+      nav.classList.remove("active");
+      button.setAttribute("aria-expanded","false");
+      button.setAttribute("aria-label","Open menu");
     });
-  </script>
+  });
+});
+</script>
 
-  <script>
-    /*
-      Automatic Christmas & New Year display switch for FortSecure Kenya.
-      Uses Nairobi time. Festive additions appear from 20 December 2026
-      through 2 January 2027, then the normal corporate presentation returns
-      automatically from 3 January 2027. No GitHub access or scheduled job is needed.
-    */
-    (function () {
-      try {
-        const dateParts = new Intl.DateTimeFormat("en-GB", {
-          timeZone: "Africa/Nairobi",
-          year: "numeric",
-          month: "numeric",
-          day: "numeric"
-        }).formatToParts(new Date());
-
-        const dateValues = {};
-        dateParts.forEach(function (part) {
-          if (part.type !== "literal") dateValues[part.type] = Number(part.value);
-        });
-
-        const year = dateValues.year;
-        const month = dateValues.month;
-        const day = dateValues.day;
-        const isFestivePeriod =
-          (year === 2026 && month === 12 && day >= 20) ||
-          (year === 2027 && month === 1 && day <= 2);
-
-        if (isFestivePeriod) {
-          document.body.classList.add("christmas-mode");
-        }
-      } catch (error) {
-        // If local-time detection is unavailable, keep the normal website view.
-        console.warn("FortSecure seasonal display switch could not run.", error);
-      }
-    })();
-  </script>
-
+<script>
+/*
+  FortSecure Kenya automatic seasonal switch.
+  Nairobi time: festive from 20 December 2026 through 2 January 2027.
+  Normal corporate styling resumes automatically on 3 January 2027.
+*/
+(function(){
+  try{
+    const parts=new Intl.DateTimeFormat("en-GB",{
+      timeZone:"Africa/Nairobi",
+      year:"numeric",
+      month:"numeric",
+      day:"numeric"
+    }).formatToParts(new Date());
+    const values={};
+    parts.forEach(function(part){
+      if(part.type!=="literal")values[part.type]=Number(part.value);
+    });
+    const year=values.year,month=values.month,day=values.day;
+    const festive=
+      (year===2026&&month===12&&day>=20)||
+      (year===2027&&month===1&&day<=2);
+    if(festive)document.body.classList.add("christmas-mode");
+  }catch(error){
+    console.warn("FortSecure seasonal display switch could not run.",error);
+  }
+})();
+</script>
 </body>
 </html>
